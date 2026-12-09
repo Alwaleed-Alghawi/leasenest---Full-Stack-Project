@@ -1,0 +1,49 @@
+body {
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+.brand-logo {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background-color: #2563eb;
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  margin-right: 8px;
+}
+
+.property-photo {
+  height: 150px;
+  background-color: #e0ecfc;
+  color: #64748b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+}
+
+.property-img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.rent-text {
+  color: #2563eb;
+  font-weight: 700;
+  font-size: 1.15rem;
+}
+
+.page-card {
+  border-radius: 16px;
+}
+
+.summary-box {
+  background-color: #e0ecfc;
+  border-radius: 12px;
+  padding: 20px;
+}
