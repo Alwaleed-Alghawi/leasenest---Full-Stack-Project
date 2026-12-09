@@ -1,0 +1,23 @@
+# Runs the LeaseNest server and client together
+# The database is MongoDB Atlas (set in server/.env)
+services:
+  server:
+    build: ./server
+    container_name: leasenest-server
+    ports:
+      - "5001:5001"
+    env_file:
+      - ./server/.env
+    restart: unless-stopped
+
+  client:
+    build:
+      context: ./client
+      args:
+        VITE_API_URL: http://localhost:5001/api
+    container_name: leasenest-client
+    ports:
+      - "3000:80"
+    depends_on:
+      - server
+    restart: unless-stopped
